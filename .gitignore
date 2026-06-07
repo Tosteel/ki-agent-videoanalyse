@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+.idea/
+
+# Environment / secrets
+.env
+server/.env
+
+# Runtime outputs
+server/data/
+server/jobs/
+
+# OS artifacts
+.DS_Store

@@ -1,0 +1,92 @@
+{
+  "server": "http://localhost:8005",
+  "api_key": "46deb572-0c06-4515-b6f0-4e7dc2aeff82",
+  "csv_delimiter": ";",
+  "num_thumbnails": 20,
+  "use_scene_detection": true,
+  "video": {
+    "url": "https://www.youtube.com/watch?v=6JpPTXhwjzA",
+    "prompt": "Bitte analysiere dieses Videos - insbesondere Trends und Neuheiten. Gib klare, prägnante Ergebnisse je Kategorie aus.",
+    "columns": [
+      {
+        "name": "Sprachsteuerung",
+        "description": "Funktionen, Qualität, Besonderheiten"
+      },
+      {
+        "name": "Gestensteuerung",
+        "description": "Art der Gesten, Zuverlässigkeit, Einsatzzwecke"
+      },
+      {
+        "name": "Display-Technologie",
+        "description": "Curved, OLED, AR-HUD, 3D-Display"
+      },
+      {
+        "name": "Bedienkonzept",
+        "description": "touch-only, hybrid, haptisches Feedback"
+      },
+      {
+        "name": "KI-Features",
+        "description": "Personalisierte Empfehlungen, Fahrerprofile etc."
+      },
+      {
+        "name": "Assistenzsysteme",
+        "description": "Autonomiestufe, besondere Features"
+      },
+      {
+        "name": "Services",
+        "description": "Over-the-Air-Updates / Software-Services"
+      },
+      {
+        "name": "Neuheiten",
+        "description": "im Vergleich zu Vorgängermodellen oder Konkurrenz"
+      },
+      {
+        "name": "Ergonomie der Bedienung",
+        "description": "Erreichbarkeit, logische Struktur"
+      }
+    ]
+  },
+  "csv_batch": {
+    "file_path": "/home/thirdai/Downloads/Produktvideos.csv",
+    "url_column": "URL",
+    "prompt": "Bitte analysiere dieses Videos mit Fokus auf dem Interieur - insbesondere Trends und Neuheiten. Gib klare, prägnante Ergebnisse je Kategorie aus.",
+    "columns": [
+      {
+        "name": "Sprachsteuerung",
+        "description": "Funktionen, Qualität, Besonderheiten"
+      },
+      {
+        "name": "Gestensteuerung",
+        "description": "Art der Gesten, Zuverlässigkeit, Einsatzzwecke"
+      },
+      {
+        "name": "Display-Technologie",
+        "description": "Curved, OLED, AR-HUD, 3D-Display"
+      },
+      {
+        "name": "Bedienkonzept",
+        "description": "touch-only, hybrid, haptisches Feedback"
+      },
+      {
+        "name": "KI-Features",
+        "description": "Personalisierte Empfehlungen, Fahrerprofile etc."
+      },
+      {
+        "name": "Assistenzsysteme",
+        "description": "Autonomiestufe, besondere Features"
+      },
+      {
+        "name": "Services",
+        "description": "Over-the-Air-Updates / Software-Services"
+      },
+      {
+        "name": "Neuheiten",
+        "description": "im Vergleich zu Vorgängermodellen oder Konkurrenz"
+      },
+      {
+        "name": "Ergonomie der Bedienung",
+        "description": "Erreichbarkeit, logische Struktur"
+      }
+    ]
+  }
+}

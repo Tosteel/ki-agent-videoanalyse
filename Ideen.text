@@ -1,0 +1,86 @@
+----------  Kleinere Ideen
+Video auf < 50 MB transkodieren
+ffmpeg automatisch zu 480p herunterrechnen, wenn die Datei größer ist.
+
+x Thumbnails in die CSV einbauen
+z. B. als semikolongetrennte Datei-Pfade.
+
+x Thumbnails über API bereitstellen
+/thumbnail/{job_id}/{index}
+
+---------- Audiodateien mit Längenbegrenzung erfassen
+[2025-11-30T14:22:30+00:00] Download video: https://www.youtube.com/watch?v=kDq3YyT6vRc
+[2025-11-30T14:23:28+00:00] Warning: video larger than 50 MB (401.1 MB)
+[2025-11-30T14:23:28+00:00] Extract audio: /home/thirdai/PycharmProjects/ki-agent-videoanalyse/server/data/user1/videos/kDq3YyT6vRc.mp4 -> /home/thirdai/PycharmProjects/ki-agent-videoanalyse/server/data/user1/videos/audio/kDq3YyT6vRc.mp3
+[2025-11-30T14:23:50+00:00] Transcribe audio via OpenAI: kDq3YyT6vRc.mp3
+[2025-11-30T14:24:14+00:00] Audio transcription failed: Error code: 400 - {'error': {'message': 'audio duration 1501.64898 seconds is longer than 1400 seconds which is the maximum for this model', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_value'}}
+[2025-11-30T14:24:15+00:00] Call OpenAI gpt-4o-mini for structured video analysis: kDq3YyT6vRc.mp4
+
+---------- Allgemeine Verbesserungen
+Progress detaillierter anzeigen
+z. B. DOWNLOADING → TRANSCRIBING → ANALYZING.
+
+➕ Optional (kann ich als Nächstes für dich machen)
+
+Wenn du möchtest, integriere ich:
+
+🔍 Anzeige der Thumbnails direkt in der GUI
+
+🔄 Automatisches Status-Polling bis „finished“
+
+💾 Speicherung der letzten Job-IDs
+
+🧩 Tray-Icon + Autostart
+
+📁 CSV-Batch-Analyse als eigenen Tab
+
+🎨 Optische Verbesserungen
+
+Sag einfach:
+
+👉 „Bitte Thumbnails anzeigen“
+oder
+👉 „Bitte Batch-CSV einbauen“
+
+---------- Videoanalyse Frame by Frame
+OpenAI Realtime API + Video-Streaming
+Whisper Realtime
+Custom Vision
++ Optional mit OCR
+
+---------- Empfehlung: Anzahl Frames je nach Anwendungsfall
+Auto-Interieur, Produktvideos, Möbel, UI-Videos
+
+→ 30–50 Frames sinnvoll, weil detailreich
+
+YouTube-Vlogs, Vorträge, Sprecher in Studio
+
+→ 8–12 Frames reichen (redundant sonst)
+
+Action, Sport, schnelle Schnitte
+
+→ 50 Frames sehr gut, weil Szenenwechsel dominant
+
+---------- Optionale Optimierung B: Transkript stärker gewichten
+
+Bei sehr vielen Frames kann es sinnvoll sein, die Bildmenge etwas herunterzupriorisieren.
+
+Beispiel:
+
+50 Frames
+
+komplettes Transkript
+
+strukturierter Prompt
+
+→ Modell verwendet beides gut, aber bei Videos ohne viel Bewegung reichen 30 Frames.
+
+Wenn du willst, kann ich:
+
+dynamische Frame-Anzahl abhängig von Videolänge
+
+dynamische Szenenwechsel-Erkennung
+
+„Frame-Deduplikation“
+
+einbauen.
